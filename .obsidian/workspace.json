@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux/Настройки/Приложения/Samba.md",
+                "file": "Linux/Права доступа (SUID, GUID, Sticky bit).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Samba"
+              "title": "Права доступа (SUID, GUID, Sticky bit)"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 306.16668701171875
+    "width": 386.8333435058594
   },
   "right": {
     "id": "95a988a864b72d4a",
@@ -200,21 +200,26 @@
   },
   "active": "3270e26e1b07fbcd",
   "lastOpenFiles": [
-    "Сети/OSI.md",
+    "Linux/Core/Процессы.md",
+    "Linux/Права доступа (SUID, GUID, Sticky bit).md",
+    "Linux/Популярные переменные окружения в Bash Linux.md",
+    "Linux/Пакеты.md",
+    "Linux/File System/Принцип работы.md",
+    "Linux/ТЗ/Без названия.md",
+    "Linux/Работа в Домене",
     "Linux/Users (Управление пользователями).md",
-    "Linux/Настройки/Приложения/Samba.md",
     "Linux/Systemd.md",
+    "Linux/MySQL (синтаксис).md",
+    "Linux/Desktop Environments.md",
+    "Linux/Cron.md",
+    "Linux/Тестирование и нагрузка.md",
+    "Linux/Настройки/Self hosted services/Jenkins.md",
+    "Linux/Настройки/Приложения/Samba.md",
+    "Сети/OSI.md",
     "Linux/Bash.md",
     "Linux/Backups.md",
-    "Linux/Тестирование и нагрузка.md",
     "Linux/Разобрать.md",
-    "Linux/Права доступа.md",
-    "Linux/Популярные переменные окружения в Bash Linux.md",
-    "Linux/File System/Принцип работы.md",
-    "Linux/Core/Процессы.md",
     "Linux/Настройки/SSH/SSH.md",
-    "Linux/Настройки/Self hosted services/Jenkins.md",
-    "Linux/Cron.md",
     "Linux/Настройки/Приложения/Fail2ban.md",
     "Linux/Настройки/Приложения",
     "Linux/Настройки/Self hosted services",
@@ -224,11 +229,6 @@
     "Ansible/Установка.md",
     "Docker/Dockerfile/Best practices Dockerfile.md",
     "Docker/Dockerfile/Примеры Dockerfile.md",
-    "Вопросы/Без названия.md",
-    "Docker/Dockerfile/Синтаксис Dockerfile.md",
-    "Закладки/Ссылки.md",
-    "Закладки/DevOps контент.md",
-    "Закладки/youtube.md",
     "Вопросы",
     "Linux/Firewall/UFW",
     "Linux/Firewall",
